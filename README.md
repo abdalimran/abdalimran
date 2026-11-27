@@ -29,7 +29,7 @@
 
 ## 👋 Hi there, I'm Imran
 
-A T-shaped **AI & Data Science** professional with **10+ years** of experience developing and productizing robust, scalable AI models and services. Born and raised in Dhaka, Bangladesh 🇧🇩, now based in **Singapore** 🇸🇬.
+A T-shaped **AI & Data Science** professional with **10+ years** of experience developing and productizing robust, scalable AI models and services. Based in **Singapore** 🇸🇬.
 
 - 🔭 **Senior AI Scientist** at [**Aon**](https://www.aon.com/), building LLM, VLM and document-intelligence solutions
 - 🧪 Researching **multimodal AI**, **agentic AI** and **retrieval-augmented generation (RAG)**
